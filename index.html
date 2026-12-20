@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where does the food go?</title>
+<meta name="claude:search" content="An interactive, cartoon-style class presentation about food waste in Indonesia's free school-meal programme, analysed with SAS. Viewers click or use arrow keys through 18 slides that reveal SAS code, guess-first quiz questions, animated bar charts and answers, with speaker notes and a running quiz score. Bright orange and blue with friendly mascots, like a game-show slide deck.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:wght@400;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--orange:#FF9A1F;--sun:#FFC93C;--blue:#1E6FD9;--sky:#4FB3FF;--navy:#2B2140;--red:#F2542D;--yellow:#FFD23F;--code:#1E1B3A;--green:#2BB673;--pale:#F3F7FF;--fun:'Luckiest Guy','Arial Rounded MT Bold','Trebuchet MS',sans-serif}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:linear-gradient(160deg,#4FB3FF 0%,#1E6FD9 70%,#1557C0 100%);color:var(--navy);font:16px/1.5 Nunito,system-ui,sans-serif;overflow:hidden}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="m-rice" viewBox="0 0 600 600"><ellipse cx="300" cy="570" rx="190" ry="26.6" fill="#000" opacity="0.18"/>
+  <path d="M95 400 C40 370 30 300 55 260" fill="none" stroke="#2B2140" stroke-width="22" stroke-linecap="round"/>
+  <path d="M95 400 C40 370 30 300 55 260" fill="none" stroke="#1E88E5" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="55" cy="252" r="24" fill="#1E88E5" stroke="#2B2140" stroke-width="10"/>
+  <path d="M505 400 C560 380 575 330 560 290" fill="none" stroke="#2B2140" stroke-width="22" stroke-linecap="round"/>
+  <path d="M505 400 C560 380 575 330 560 290" fill="none" stroke="#1E88E5" stroke-width="10" stroke-linecap="round"/>
+  <rect x="548" y="150" width="16" height="150" rx="8" fill="#FFD23F" stroke="#2B2140" stroke-width="7" transform="rotate(12 556 225)"/>
+  <ellipse cx="547" cy="140" rx="30" ry="40" fill="#FFD23F" stroke="#2B2140" stroke-width="10" transform="rotate(12 547 140)"/>
+  <circle cx="560" cy="296" r="24" fill="#1E88E5" stroke="#2B2140" stroke-width="10"/>
+  <g stroke="#2B2140" stroke-width="10" fill="#fff">
+    <circle cx="150" cy="290" r="70"/><circle cx="230" cy="245" r="90"/><circle cx="340" cy="235" r="100"/>
+    <circle cx="440" cy="275" r="80"/>
+  </g>
+  <g fill="#fff"><rect x="120" y="260" width="360" height="60"/></g>
+  <g fill="#E9E4D6">
+    <ellipse cx="200" cy="230" rx="10" ry="6" transform="rotate(-20 200 230)"/><ellipse cx="300" cy="190" rx="10" ry="6" transform="rotate(25 300 190)"/>
+    <ellipse cx="420" cy="245" rx="10" ry="6" transform="rotate(-35 420 245)"/><ellipse cx="160" cy="275" rx="10" ry="6"/>
+    <ellipse cx="460" cy="290" rx="10" ry="6" transform="rotate(30 460 290)"/>
+  </g>
+  
+  <circle cx="240" cy="205" r="58" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="250" cy="213" r="26.1" fill="#2B2140"/>
+  <circle cx="258.7" cy="202.56" r="8.120000000000001" fill="#fff"/>
+  <circle cx="370" cy="195" r="64" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="364" cy="205" r="28.8" fill="#2B2140"/>
+  <circle cx="373.6" cy="193.48" r="8.96" fill="#fff"/>
+  <path d="M90 315 L510 315 C505 470 420 545 300 545 C180 545 95 470 90 315 Z" fill="#1E88E5" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="75" y="295" width="450" height="42" rx="21" fill="#4FB3FF" stroke="#2B2140" stroke-width="10"/>
+  <path d="M195 375 C230 500 370 500 405 375 Z" fill="#7A1F2B" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <ellipse cx="300" cy="450" rx="55" ry="25" fill="#FF6F8E"/>
+  <rect x="235" y="372" width="36" height="34" rx="6" fill="#fff" stroke="#2B2140" stroke-width="6"/>
+  <rect x="329" y="372" width="36" height="34" rx="6" fill="#fff" stroke="#2B2140" stroke-width="6"/>
+  <ellipse cx="150" cy="390" rx="28" ry="16" fill="#FF8FB1" opacity="0.8"/><ellipse cx="450" cy="390" rx="28" ry="16" fill="#FF8FB1" opacity="0.8"/>
+  <path d="M140 470 Q300 520 460 470" fill="none" stroke="#1565C0" stroke-width="8" opacity="0.6"/></symbol><symbol id="m-thermo_hot" viewBox="0 0 600 600"><ellipse cx="300" cy="580" rx="150" ry="21.000000000000004" fill="#000" opacity="0.18"/>
+  <g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="0.9">
+    <path d="M200 70 q-25 -25 0 -50"/><path d="M400 70 q25 -25 0 -50"/><path d="M300 30 q-20 -15 0 -28"/></g>
+  <rect x="235" y="70" width="130" height="380" rx="65" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <rect x="270" y="115" width="60" height="330" rx="30" fill="#F2542D"/>
+  <g stroke="#2B2140" stroke-width="6" stroke-linecap="round"><path d="M335 140 h22 M335 190 h14 M335 240 h22 M335 290 h14 M335 340 h22"/></g>
+  <circle cx="300" cy="460" r="105" fill="#F2542D" stroke="#2B2140" stroke-width="10"/>
+  
+  <circle cx="260" cy="440" r="30" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="264" cy="446" r="13.5" fill="#2B2140"/>
+  <circle cx="268.5" cy="440.6" r="4.2" fill="#fff"/>
+  <circle cx="340" cy="440" r="30" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="336" cy="446" r="13.5" fill="#2B2140"/>
+  <circle cx="340.5" cy="440.6" r="4.2" fill="#fff"/>
+  <path d="M255 495 Q300 535 345 495" fill="none" stroke="#2B2140" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="225" cy="490" rx="18" ry="10" fill="#FF9BAE"/><ellipse cx="375" cy="490" rx="18" ry="10" fill="#FF9BAE"/>
+  <path d="M235 300 C170 300 150 260 140 230" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="138" cy="222" r="22" fill="#F2542D" stroke="#2B2140" stroke-width="8"/>
+  <path d="M365 300 C430 300 450 250 460 220" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="462" cy="212" r="22" fill="#F2542D" stroke="#2B2140" stroke-width="8"/></symbol><symbol id="m-thermo_cold" viewBox="0 0 600 600"><ellipse cx="300" cy="580" rx="150" ry="21.000000000000004" fill="#000" opacity="0.18"/>
+  <g stroke="#BDE3FF" stroke-width="10" stroke-linecap="round">
+    <path d="M150 150 l-40 -10 M150 200 l-45 5 M450 150 l40 -10 M450 200 l45 5"/></g>
+    <g fill="#fff" stroke="#2B2140" stroke-width="5"><path d="M470 330 l12 30 l12 -30 z"/><path d="M110 330 l12 34 l12 -34 z"/></g>
+  <rect x="235" y="70" width="130" height="380" rx="65" fill="#E3F2FD" stroke="#2B2140" stroke-width="10"/>
+  <rect x="270" y="330" width="60" height="115" rx="30" fill="#2F80ED"/>
+  <g stroke="#2B2140" stroke-width="6" stroke-linecap="round"><path d="M335 140 h22 M335 190 h14 M335 240 h22 M335 290 h14 M335 340 h22"/></g>
+  <circle cx="300" cy="460" r="105" fill="#2F80ED" stroke="#2B2140" stroke-width="10"/>
+  
+  <circle cx="260" cy="440" r="30" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="264" cy="446" r="13.5" fill="#2B2140"/>
+  <circle cx="268.5" cy="440.6" r="4.2" fill="#fff"/>
+  <circle cx="340" cy="440" r="30" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="336" cy="446" r="13.5" fill="#2B2140"/>
+  <circle cx="340.5" cy="440.6" r="4.2" fill="#fff"/>
+  <path d="M255 520 L270 505 L285 520 L300 505 L315 520 L330 505 L345 520" fill="none" stroke="#2B2140" stroke-width="8" stroke-linejoin="round"/>
+     <path d="M235 405 L282 418 M365 405 L318 418" stroke="#2B2140" stroke-width="9" stroke-linecap="round"/>
+     <path d="M395 480 q10 20 0 35 q-10 -15 0 -35z" fill="#BDE3FF" stroke="#2B2140" stroke-width="4"/>
+  <path d="M235 300 C170 300 150 260 140 230" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="138" cy="222" r="22" fill="#2F80ED" stroke="#2B2140" stroke-width="8"/>
+  <path d="M365 300 C430 300 450 340 460 360" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="462" cy="366" r="22" fill="#2F80ED" stroke="#2B2140" stroke-width="8"/></symbol><symbol id="m-boat" viewBox="0 0 600 600"><rect x="292" y="70" width="16" height="300" rx="6" fill="#8D5524" stroke="#2B2140" stroke-width="7"/>
+  <path d="M312 85 L470 320 L312 320 Z" fill="#fff" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M288 110 L160 320 L288 320 Z" fill="#FFD23F" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="380" cy="250" r="30" fill="#F2542D" stroke="#2B2140" stroke-width="6"/>
+  <rect x="330" y="300" width="100" height="62" rx="10" fill="#EF5350" stroke="#2B2140" stroke-width="8"/>
+  <rect x="325" y="292" width="110" height="20" rx="8" fill="#FF8A80" stroke="#2B2140" stroke-width="7"/>
+  <path d="M70 360 L530 360 L470 480 C400 500 200 500 130 480 Z" fill="#FF9800" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M90 390 L515 390" stroke="#E65100" stroke-width="10"/>
+  
+  <circle cx="230" cy="425" r="26" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="235" cy="429" r="11.700000000000001" fill="#2B2140"/>
+  <circle cx="238.9" cy="424.32" r="3.6400000000000006" fill="#fff"/>
+  <circle cx="320" cy="425" r="26" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="325" cy="429" r="11.700000000000001" fill="#2B2140"/>
+  <circle cx="328.9" cy="424.32" r="3.6400000000000006" fill="#fff"/>
+  <path d="M245 460 Q275 480 305 460" fill="none" stroke="#2B2140" stroke-width="8" stroke-linecap="round"/>
+  <path d="M20 500 Q75 465 130 500 T240 500 T350 500 T460 500 T580 500 L580 600 L20 600 Z" fill="#2F9BFF" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M60 545 q30 -18 60 0 M300 555 q30 -18 60 0 M470 535 q25 -15 50 0" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/></symbol><symbol id="m-lunchbox" viewBox="0 0 600 600"><ellipse cx="300" cy="575" rx="190" ry="26.6" fill="#000" opacity="0.18"/>
+  <path d="M120 230 L170 95 L490 120 L470 240 Z" fill="#FF8A80" stroke="#2B2140" stroke-width="10" stroke-linejoin="round"/>
+  <g stroke="#2B2140" stroke-width="7">
+    <circle cx="200" cy="230" r="40" fill="#66BB6A"/><circle cx="250" cy="210" r="38" fill="#fff"/><circle cx="305" cy="225" r="36" fill="#fff"/>
+    <ellipse cx="380" cy="222" rx="55" ry="30" fill="#FFB74D"/><circle cx="440" cy="232" r="30" fill="#66BB6A"/>
+  </g>
+  <rect x="95" y="235" width="410" height="300" rx="45" fill="#EF5350" stroke="#2B2140" stroke-width="10"/>
+  <rect x="95" y="235" width="410" height="50" rx="25" fill="#E53935" stroke="#2B2140" stroke-width="10"/>
+  
+  <circle cx="235" cy="370" r="40" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="235" cy="380" r="18" fill="#2B2140"/>
+  <circle cx="241" cy="372.8" r="5.6000000000000005" fill="#fff"/>
+  <circle cx="365" cy="370" r="40" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="365" cy="380" r="18" fill="#2B2140"/>
+  <circle cx="371" cy="372.8" r="5.6000000000000005" fill="#fff"/>
+  <path d="M195 320 L265 340 M405 320 L335 340" stroke="#2B2140" stroke-width="10" stroke-linecap="round"/>
+  <path d="M250 470 Q300 430 350 470" fill="none" stroke="#2B2140" stroke-width="11" stroke-linecap="round"/>
+  <path d="M200 415 q14 30 0 50 q-14 -20 0 -50z" fill="#64B5F6" stroke="#2B2140" stroke-width="5"/>
+  <path d="M95 420 C40 430 30 480 50 510" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <path d="M505 420 C560 430 570 480 550 510" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/></symbol><symbol id="m-coin" viewBox="0 0 600 600"><ellipse cx="300" cy="575" rx="160" ry="22.400000000000002" fill="#000" opacity="0.18"/>
+  <path d="M130 330 C70 300 60 240 80 200" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <path d="M470 330 C530 300 545 250 530 205" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="300" cy="320" r="210" fill="#FFC21A" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="300" cy="320" r="165" fill="#FFD54F" stroke="#E0A000" stroke-width="10"/>
+  <text x="300" y="275" font-family="Luckiest Guy" font-size="110" fill="#E09A00" text-anchor="middle">Rp</text>
+  
+  <circle cx="245" cy="340" r="34" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="251" cy="340" r="15.3" fill="#2B2140"/>
+  <circle cx="256.1" cy="333.88" r="4.760000000000001" fill="#fff"/>
+  <circle cx="355" cy="340" r="34" fill="#fff" stroke="#2B2140" stroke-width="10"/>
+  <circle cx="349" cy="340" r="15.3" fill="#2B2140"/>
+  <circle cx="354.1" cy="333.88" r="4.760000000000001" fill="#fff"/>
+  <ellipse cx="300" cy="425" rx="30" ry="22" fill="#7A1F2B" stroke="#2B2140" stroke-width="8"/>
+  <path d="M470 180 q20 35 0 60 q-20 -25 0 -60z" fill="#64B5F6" stroke="#2B2140" stroke-width="6"/>
+  <path d="M200 285 L270 300 M400 285 L330 300" stroke="#2B2140" stroke-width="9" stroke-linecap="round"/></symbol><symbol id="m-bot" viewBox="0 0 600 600"><ellipse cx="300" cy="578" rx="170" ry="23.8" fill="#000" opacity="0.18"/>
+  <path d="M300 95 L300 45" stroke="#2B2140" stroke-width="12"/><circle cx="300" cy="38" r="24" fill="#F2542D" stroke="#2B2140" stroke-width="8"/>
+  <path d="M110 330 C50 320 40 260 60 220" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="62" cy="212" r="24" fill="#B0BEC5" stroke="#2B2140" stroke-width="8"/>
+  <path d="M490 330 C550 340 560 400 540 440" fill="none" stroke="#2B2140" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="538" cy="448" r="24" fill="#B0BEC5" stroke="#2B2140" stroke-width="8"/>
+  <rect x="260" y="460" width="80" height="70" fill="#B0BEC5" stroke="#2B2140" stroke-width="10"/>
+  <rect x="180" y="515" width="240" height="40" rx="20" fill="#90A4AE" stroke="#2B2140" stroke-width="10"/>
+  <rect x="80" y="95" width="440" height="380" rx="50" fill="#ECEFF1" stroke="#2B2140" stroke-width="10"/>
+  <rect x="120" y="135" width="360" height="300" rx="30" fill="#1E1B3A" stroke="#2B2140" stroke-width="8"/>
+  <rect x="180" y="200" width="70" height="90" rx="30" fill="#FFD23F"/><rect x="350" y="200" width="70" height="90" rx="30" fill="#FFD23F"/>
+  <rect x="200" y="215" width="22" height="34" rx="10" fill="#1E1B3A"/><rect x="370" y="215" width="22" height="34" rx="10" fill="#1E1B3A"/>
+  <path d="M220 340 Q300 400 380 340" fill="none" stroke="#9DD3A8" stroke-width="14" stroke-linecap="round"/>
+  <text x="300" y="420" font-family="Luckiest Guy" font-size="38" fill="#4FB3FF" text-anchor="middle">PROC SQL;</text></symbol></svg>
+
+<style>
+.wave{position:fixed;inset:0 0 auto 0;height:clamp(150px,24vh,230px);pointer-events:none;z-index:0}
+.wave svg{width:100%;height:100%;display:block}
+.sparkle{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(circle at 12% 78%,#fff3 0 9px,transparent 10px),radial-gradient(circle at 88% 64%,#fff2 0 14px,transparent 15px),radial-gradient(circle at 70% 90%,#fff3 0 6px,transparent 7px),radial-gradient(circle at 35% 60%,#fff2 0 5px,transparent 6px)}
+.top{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px max(16px,2vw);flex-wrap:wrap}
+.brand{font-family:var(--fun);font-size:22px;color:#fff;-webkit-text-stroke:1.5px var(--navy);paint-order:stroke;letter-spacing:.5px;margin-right:auto;line-height:1;padding-top:4px}
+.pill{background:var(--navy);color:var(--yellow);border-radius:99px;padding:6px 14px;font-weight:800;font-size:14px;white-space:nowrap}
+.pill.w{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.ib{width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);display:grid;place-items:center;box-shadow:0 3px 0 var(--navy);transition:transform .15s}
+.ib:hover{transform:translateY(-2px)}.ib:active{transform:translateY(2px);box-shadow:0 1px 0 var(--navy)}
+.ib svg{width:22px;height:22px}
+@media(max-width:640px){.brand{font-size:17px}.pill.sp{display:none}}
+@media(max-width:480px){.brand,#bFull{display:none}#count{margin-right:auto}}
+</style>
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1440 230" preserveAspectRatio="none"><defs><linearGradient id="og" x1="0" x2="1"><stop offset="0" stop-color="#FFC93C"/><stop offset="1" stop-color="#FF8A1F"/></linearGradient></defs><path d="M0 0H1440V150C1280 205 1150 130 1000 170C820 220 660 150 480 185C300 220 160 170 0 210Z" fill="url(#og)"/><path d="M0 210C160 170 300 220 480 185C660 150 820 220 1000 170C1150 130 1280 205 1440 150V168C1280 223 1150 148 1000 188C820 238 660 168 480 203C300 238 160 188 0 228Z" fill="#fff" opacity=".45"/></svg></div>
+<div class="sparkle" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="brand">Where does the food go?</div>
+  <span class="pill w" id="count">1 / 18</span>
+  <span class="pill sp" id="who">Ayush Sood</span>
+  <span class="pill" id="score" title="Your quiz guesses">Guesses 0 / 0</span>
+  <button class="ib" id="bMenu" aria-label="All slides (M)"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></button>
+  <button class="ib" id="bNotes" aria-label="Speaker notes (N)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></button>
+  <button class="ib" id="bFull" aria-label="Full screen (F)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</header>
+
+<style>
+.deck{position:fixed;inset:64px 0 0 0;z-index:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:8px max(16px,3vw) 100px;position:relative;scroll-padding-bottom:100px}
+.in{max-width:1240px;margin:0 auto;display:grid;gap:16px}
+.hd{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.ttl{font-family:var(--fun);font-weight:400;font-size:clamp(26px,3.3vw,42px);line-height:1.05;color:#fff;background:var(--blue);border:3px solid var(--navy);border-radius:22px;padding:12px 22px 8px;margin:0;box-shadow:0 5px 0 var(--navy);transform:rotate(-1deg);margin-right:auto;max-width:100%}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{background:#fff;border:2px solid var(--navy);border-radius:99px;padding:5px 12px;font-weight:800;font-size:13px}
+.chip.q{background:var(--yellow);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;padding:0;font-size:16px;font-weight:900}
+.sub{margin:0;font-weight:800;font-size:17px;max-width:70ch}
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:stretch}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.card{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:18px 20px;box-shadow:0 6px 0 rgba(43,33,64,.85)}
+.lab{font-weight:900;font-size:13px;color:var(--blue);margin:0 0 8px}
+.on .ttl{animation:fly .6s cubic-bezier(.2,1.4,.4,1) both}
+.on .chip{animation:pop .5s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(.35s + var(--d,0) * .12s)}
+.on .sub{animation:fade .6s .3s both}
+@keyframes fly{from{transform:translateX(-60px) rotate(-6deg);opacity:0}}
+@keyframes pop{0%{transform:scale(0);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes drop{0%{transform:translateY(-120px);opacity:0}45%{transform:none;opacity:1}65%{transform:translateY(-22px)}82%{transform:none}92%{transform:translateY(-6px)}}
+@keyframes shiver{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+[data-s]{opacity:0;transform:translateY(24px) scale(.97);transition:opacity .45s,transform .55s cubic-bezier(.2,1.4,.4,1);pointer-events:none}
+[data-s].show{opacity:1;transform:none;pointer-events:auto}
+[data-s].gone{display:none}
+</style>
+
+<style>
+.code{background:var(--code);border:3px solid var(--yellow);border-radius:22px;padding:16px 18px;color:#E6E4F2;box-shadow:0 6px 0 rgba(43,33,64,.85);display:flex;flex-direction:column;gap:10px}
+.two>.code{min-height:250px}
+.code .bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.code .lab{color:var(--yellow);margin:0;margin-right:auto}
+.code pre{margin:0;font:13.5px/1.55 'JetBrains Mono',Consolas,monospace;overflow-x:auto;white-space:pre}
+.k{color:var(--yellow)}.s{color:#7EE0A1}.n{color:#FFA98F}
+.ex{display:none;font-size:16px;line-height:1.55;color:#fff;background:#2E2A55;border-radius:14px;padding:12px 14px}
+.code.flip pre{display:none}.code.flip .ex{display:block;animation:pop .4s both}
+.xb{background:var(--yellow);color:var(--navy);border:2px solid var(--navy);border-radius:99px;padding:8px 14px;font-weight:900;font-size:14px;min-height:40px}
+.quiz{background:var(--yellow);border:3px solid var(--navy);border-radius:22px;padding:18px 20px;box-shadow:0 6px 0 rgba(43,33,64,.85);display:flex;flex-direction:column;gap:12px}
+.quiz h3{margin:0;font-family:var(--fun);font-weight:400;font-size:24px;line-height:1.1}
+.quiz p{margin:0;font-weight:800;font-size:17px}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:3px solid var(--navy);border-radius:16px;padding:12px 16px;font-weight:800;font-size:16px;min-height:48px;box-shadow:0 4px 0 var(--navy);transition:transform .12s,background .2s}
+.opt:hover{transform:translateY(-2px);background:#FFF6D6}
+.opt.ok{background:var(--green);color:#fff}.opt.no{background:var(--red);color:#fff}
+.verdict{font-family:var(--fun);font-size:26px;min-height:30px}
+.cell{display:grid}.cell>*{grid-area:1/1}
+.bottom{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:center}
+.mas{width:110px;height:110px;filter:drop-shadow(0 6px 0 rgba(43,33,64,.25))}
+.on .mas{animation:drop 1.1s .3s both,bob 2.6s 1.5s ease-in-out infinite}
+.mas.cold{animation:shiver .12s infinite!important}
+.bub{position:relative;background:#fff;border:3px solid var(--navy);border-radius:20px;padding:14px 18px;font-size:17px;box-shadow:0 5px 0 rgba(43,33,64,.85)}
+.bub::before{content:"";position:absolute;left:-16px;top:50%;margin-top:-12px;border:12px solid transparent;border-right:16px solid var(--navy);border-left:0}
+.bub::after{content:"";position:absolute;left:-10px;top:50%;margin-top:-9px;border:9px solid transparent;border-right:12px solid #fff;border-left:0}
+.bub b:first-child{color:var(--red);font-weight:900;margin-right:8px}
+@media(max-width:560px){.bottom{grid-template-columns:70px minmax(0,1fr)}.mas{width:70px;height:70px}}
+</style>
+
+<style>
+.bars{display:grid;gap:9px}
+.br{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-weight:800;font-size:15px}
+.br i{height:26px;background:var(--pale);border-radius:99px;overflow:hidden;border:2px solid var(--navy)}
+.br i b{display:block;height:100%;width:0;background:var(--sky);border-radius:99px;transition:width 1.1s cubic-bezier(.2,1.2,.4,1)}
+.br i b.hi{background:var(--red)}
+.show .br i b,.br i b.go{width:var(--w)}
+.br em{font-style:normal;text-align:right}
+.big{font-family:var(--fun);font-size:clamp(30px,4vw,46px);line-height:1;color:var(--red)}
+.big.b{color:var(--blue)}.big.o{color:var(--orange)}
+.row{display:flex;gap:18px;flex-wrap:wrap}
+.row>div{flex:1 1 150px}
+.note{font-size:15px;margin:4px 0 0}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px}
+th{background:var(--blue);color:#fff;padding:8px 10px;text-align:center}
+th:first-child{border-radius:12px 0 0 0;text-align:left}th:last-child{border-radius:0 12px 0 0}
+td{padding:8px 10px;border-bottom:2px solid #E4E8F5;text-align:center}
+td:first-child{text-align:left;font-weight:800}
+td.z{color:#A8A3BF}td.hot{background:var(--red);color:#fff;font-weight:900;border-radius:10px;animation:ring 1.4s 1s infinite}
+tr.hot td{background:#FFE6DE}
+@keyframes ring{50%{box-shadow:0 0 0 6px #FF9A1F88}}
+.scroll{overflow-x:auto}
+.checks{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.checks li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;font-weight:700}
+.checks i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-style:normal;font-weight:900;border:2px solid var(--navy)}
+.checks li.w i{background:var(--red)}
+.dots{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.dots span{width:38px;height:38px;border-radius:50%;border:2px solid var(--navy);display:grid;place-items:center;font-weight:900}
+.dots span.y{background:var(--red);color:#fff}
+.show .dots span{animation:pop .5s both;animation-delay:calc(var(--d) * .1s)}
+.mono{font-family:'JetBrains Mono',Consolas,monospace;font-weight:700;font-size:14px;color:var(--blue);overflow-wrap:anywhere}
+.cost{display:grid;gap:12px}
+.cost .seg{display:flex;height:42px;border:3px solid var(--navy);border-radius:14px;overflow:hidden;width:var(--w)}
+.cost .seg span{display:grid;place-items:center;color:#fff;font-weight:900;font-size:15px;white-space:nowrap}
+.show .cost .seg{animation:grow 1s cubic-bezier(.2,1.2,.4,1) both;transform-origin:left}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:800}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:20px;align-items:center}
+.logo{font-family:var(--fun);font-weight:400;font-size:clamp(44px,min(7vw,11vh),100px);line-height:.95;margin:0;color:#fff;-webkit-text-stroke:3px var(--navy);paint-order:stroke;text-shadow:6px 6px 0 rgba(43,33,64,.35);transform:rotate(-3deg)}
+.logo span{color:var(--yellow);display:block}
+.on .logo{animation:pop .9s cubic-bezier(.2,1.5,.4,1) both}
+.tag{font-weight:900;font-size:19px;margin:14px 0 6px;max-width:34ch}
+.names{font-weight:700;margin:0}
+.kick{display:inline-block;background:var(--navy);color:var(--yellow);border-radius:99px;padding:6px 16px;font-weight:900;font-size:13px;margin-bottom:10px}
+.heroart{position:relative;aspect-ratio:1;max-width:min(420px,46vh);width:100%;justify-self:center}
+.heroart svg{position:absolute}
+.on .heroart .r{animation:drop 1.2s .2s both,bob 3s 1.6s ease-in-out infinite}
+.on .heroart .t{animation:pop .7s 1s both,bob 2s 2s ease-in-out infinite}
+.on .heroart .bt{animation:fade .8s 1.3s both,sail 4s 2.2s ease-in-out infinite}
+@keyframes sail{50%{transform:translateX(-26px) rotate(-4deg)}}
+.hint{font-weight:900;color:#fff;background:var(--red);border:3px solid var(--navy);border-radius:99px;padding:10px 18px;display:inline-block;box-shadow:0 4px 0 var(--navy);animation:bob 1.6s infinite}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.heroart{max-width:300px}}
+.themes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:1000px){.themes{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.theme{display:flex;flex-direction:column;gap:10px}
+.on .theme,.on .stage,.on .rec{animation:pop .6s both;animation-delay:calc(.3s + var(--d) * .14s)}
+.theme h3,.stage h3,.rec h3{margin:0;font-size:19px;line-height:1.15;font-weight:900}
+.qb{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:center;text-align:left;background:none;border:0;padding:4px 0;font-weight:700;min-height:40px;color:var(--navy)}
+.qb b{background:var(--c);color:#fff;border-radius:99px;padding:4px 10px;font-size:13px;border:2px solid var(--navy)}
+.qb:hover span{text-decoration:underline}
+.lines{display:flex;height:34px;border:3px solid var(--navy);border-radius:14px;overflow:hidden}
+.lines span{display:block}
+.on .lines span{animation:grow .8s both;transform-origin:left;animation-delay:calc(var(--d) * .15s)}
+.stages{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+@media(max-width:1000px){.stages{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}}
+.stage{text-align:left;color:var(--navy);display:flex;flex-direction:column;gap:6px}
+.stage .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font-weight:900;border:2px solid var(--navy)}
+.stage small{font-size:14px;color:#5A5470;font-weight:700}
+.stage:hover{transform:translateY(-3px)}
+.recs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:800px){.recs{grid-template-columns:minmax(0,1fr)}}
+.rec{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px}
+.rec .ic{width:56px;height:56px;border-radius:50%;background:var(--c);border:3px solid var(--navy);display:grid;place-items:center;color:#fff;font-family:var(--fun);font-size:26px;padding-top:4px}
+.rec p{margin:6px 0 8px}
+.ev{display:flex;gap:6px;flex-wrap:wrap}
+.ev button{background:var(--yellow);border:2px solid var(--navy);border-radius:99px;padding:5px 12px;font-weight:900;font-size:13px;min-height:36px}
+.parade{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.parade svg{width:min(15vw,120px);height:min(15vw,120px)}
+.on .parade svg{animation:drop 1s both,bob 2.4s ease-in-out infinite;animation-delay:calc(var(--d) * .15s),calc(1.2s + var(--d) * .2s)}
+.thanks{font-family:var(--fun);font-size:clamp(40px,6vw,80px);line-height:1;color:var(--yellow);-webkit-text-stroke:3px var(--navy);paint-order:stroke;text-shadow:5px 5px 0 rgba(43,33,64,.35);margin:0;transform:rotate(-3deg);text-align:center}
+.on .thanks{animation:pop 1s .5s cubic-bezier(.2,1.5,.4,1) both}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols ul{margin:8px 0 0;padding-left:20px;font-weight:700}
+.cols li{margin-bottom:6px}
+.final{text-align:center;font-weight:900;font-size:19px;color:#fff;margin:0}
+.restart{background:var(--yellow);border:3px solid var(--navy);border-radius:99px;padding:10px 22px;font-weight:900;box-shadow:0 4px 0 var(--navy);justify-self:center;min-height:48px}
+</style>
+
+<style>
+.nav{position:fixed;right:max(16px,2vw);bottom:18px;z-index:6;display:flex;gap:10px}
+.nav .ib{width:58px;height:58px;background:var(--yellow)}
+.nav .ib svg{width:28px;height:28px}
+.prog{position:fixed;left:0;bottom:0;height:8px;background:var(--yellow);z-index:6;transition:width .4s;border-top-right-radius:8px;box-shadow:0 -2px 0 var(--navy) inset}
+.step{position:fixed;left:max(16px,2vw);bottom:22px;z-index:6;color:#fff;font-weight:800;font-size:14px;background:#2B214099;border-radius:99px;padding:6px 14px}
+.drawer{position:fixed;left:0;right:0;bottom:0;z-index:8;background:#fff;border-top:4px solid var(--navy);border-radius:24px 24px 0 0;max-height:48vh;overflow-y:auto;padding:18px max(16px,4vw) 28px;transform:translateY(105%);transition:transform .35s cubic-bezier(.2,1.2,.4,1);box-shadow:0 -10px 30px #0004}
+.drawer.open{transform:none}
+.drawer h2{margin:0 0 4px;font-family:var(--fun);font-weight:400;font-size:26px;color:var(--blue)}
+.drawer p{margin:0 0 10px;max-width:75ch;font-size:17px}
+.drawer .x{position:absolute;right:16px;top:14px}
+.menu{position:fixed;inset:0;z-index:9;background:#1E1B3Aee;display:none;overflow-y:auto;padding:80px max(16px,4vw) 40px}
+.menu.open{display:block}
+.menu h2{font-family:var(--fun);font-weight:400;color:#fff;font-size:34px;margin:0 0 16px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;max-width:1240px}
+.mgrid button{text-align:left;background:#fff;border:3px solid var(--navy);border-radius:18px;padding:12px 14px;min-height:84px;display:grid;gap:4px;box-shadow:0 4px 0 var(--yellow)}
+.mgrid button b{font-size:15px;line-height:1.2}
+.mgrid button small{font-weight:800;color:var(--blue)}
+.mgrid button.cur{background:var(--yellow)}
+.menu .x{position:fixed;right:max(16px,4vw);top:16px}
+.boom{position:fixed;width:12px;height:12px;border-radius:3px;z-index:20;pointer-events:none;animation:boom 1.1s ease-out forwards}
+@keyframes boom{to{transform:translate(var(--x),var(--y)) rotate(540deg);opacity:0}}
+</style>
+
+<main class="deck" id="deck" aria-live="polite"></main>
+<div class="prog" id="prog"></div>
+<div class="step" id="stepTxt">Press → or tap Next</div>
+<nav class="nav">
+  <button class="ib" id="bPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="ib" id="bNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</nav>
+<aside class="drawer" id="drawer" aria-label="Speaker notes">
+  <button class="ib x" id="bNotesX" aria-label="Close notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h2 id="nWho">Speaker notes</h2>
+  <div id="nBody"></div>
+</aside>
+<div class="menu" id="menu" role="dialog" aria-label="All slides">
+  <button class="ib x" id="bMenuX" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <h2>Jump to a slide</h2>
+  <div class="mgrid" id="mgrid"></div>
+</div>
+
+<script>
+{
+const SP = ["Ayush Sood","Divyanshi Agarwal","Nimisha Suresh Kadam","Rishabh Pandey","Srishti","Vishal Vinayan"];
+const NOTES = [["Good morning. We are Group 9.", "Indonesia's MBG programme sends free meals to children and mothers by van, motorbike, cart and even boat. We studied 1,549 of those deliveries.", "Our presentation is built around one idea: every claim we make comes from a question, a piece of SAS code, and an output table. You can see that on this slide. On the left is a short piece of PROC SQL. It groups meals by how warm they were on arrival and averages the plate waste. On the right is what SAS returned. Meals below 48 degrees lose almost 19 percent of the food. Warmer meals lose about 13."], ["Our first job was to size the problem, which covers questions 2 and 3.", "PROC MEANS told us that, on average, 13.61 percent of each meal is left on the plate.", "Then we turned that into money. The code on the left is a simple PROC SQL query. It averages the cooking cost, averages the waste-adjusted cost, and subtracts one from the other.", "The answer is on the right. A meal costs about 13,500 rupiah to cook. Once you count the food thrown away, the food that is actually eaten costs about 15,700. So about 2,200 rupiah per meal, or 16 percent, is lost to waste."], ["Before writing any code, we wrote 15 questions in five themes. First, how big is the problem. Second, does delivery matter: temperature, travel time, distance, transport and region. Third, who and what is on the plate: recipients, proteins, waste reasons and calories. Fourth, can we trust the labels the data already gives us. And fifth, do our findings still hold when we look differently.", "Each question is linked to a numbered output in our SAS program, so every answer can be traced back to the code.", "One question from the project brief, about trends over time, could not be answered because the data has no dates. We recorded that as a limitation instead of guessing.", "Over to Divyanshi."], ["Thank you, Ayush. This slide is a map of our SAS program. It is 403 lines long and produces 35 numbered output tables.", "It runs in six stages. The coloured bar shows how many lines each takes. The biggest, in orange, compares groups, mostly with PROC SQL and GROUP BY.", "We kept mostly to what we learned in class: the DATA step, PROC SQL, PROC MEANS, SORT and PRINT. The two main additions were PROC FREQ for counts and PROC CORR for correlations.", "Each card shows who presents that stage. I will start with the first two."], ["Stage one is getting the data into SAS.", "PROC IMPORT reads the Cleaned_Data sheet of our Excel workbook into a SAS table called mbg_import.", "We then hit a real problem. SAS only allows column names up to 32 characters. Three of our column names were longer, so SAS cut them off. You can see one on the right: waste_adjusted_effective_cost_id, with the final r missing.", "So in a DATA step we copy each broken name into a short, clear name, and drop the broken one.", "The DROP= option also removes four groups we had made by hand in Excel, taking us from 30 columns to 26, so every group is rebuilt by a written rule in SAS."], ["Stage two asks a simple question: can we trust the data?", "The first PROC SQL query counts all rows and counts distinct distribution IDs. Both come back as 1,549, so every delivery appears once.", "The second query is a double check. It groups by ID and uses HAVING to keep only IDs that appear more than once. It returned no rows.", "Then PROC MEANS with NMISS showed zero missing values in all 17 numeric columns.", "But PROC MEANS also showed percentiles, and that is where we found something odd. Temperature never drops below 30 degrees, travel time stops at 120 minutes, and the risk score stops at 10. These look like limits built into the data. With the unknown source, we treat the data as a realistic case study.", "Over to Nimisha."], ["Thank you, Divyanshi. To compare groups, we first have to create them.", "At the top of the code, IF, ELSE IF and ELSE sort every meal into three temperature bands: below 48, 48 to 60, and above 60 degrees. We did the same for travel time and waste.", "Below that are two flags made with IFN. A meal gets a 1 if it arrived below 48 degrees, otherwise 0. The same for meals with more than 20 percent waste. IFC labels local sourcing as high or low.", "The right side shows why flags are useful. Take ten boat deliveries. If three are flagged 1, the average is 0.3, which means 30 percent arrived cold. So later, one line of SQL, average of the flag times 100, gives us a percentage for every group."], ["Our data came with ready-made measures but no formulas, so in a DATA step we recalculated three ourselves. Effective cost is meal cost divided by the share of food eaten. Cost to nutrition is cost per gram of protein. And cooling rate assumes food leaves the kitchen at 75 degrees.", "Then PROC MEANS showed the smallest and largest difference between their numbers and ours. The differences are tiny, just rounding. Only six cooling values were different, because they were capped.", "Why does this matter? It means the 16 percent cost uplift is simply waste expressed in rupiah, not a separate discovery. And it warns us that effective cost and waste will always look strongly linked, because one is calculated from the other."], ["Questions 1 and 12 ask about the programme's own ratings.", "PROC FREQ showed most deliveries are rated Standard, 63 percent, and 8 percent are Non-Compliant.", "Then this short PROC SQL query grouped by two columns at once: the rating and our temperature band. The result surprised us. All 124 Non-Compliant deliveries arrived below 48 degrees. And not a single delivery in any other rating did.", "We also found waste ceilings: Exemplary deliveries never go above 9.9 percent waste, and Standard never above 19.9.", "So the rating is built from the same measures it would be compared with. Saying \"low ratings waste more\" is true by definition. That is why we use our own bands from here on.", "Over to Rishabh."], ["Thank you, Nimisha. Questions 4 and 5 ask whether delivery conditions affect waste.", "We expected waste to rise step by step as food cools. This query groups meals by Nimisha's temperature bands and averages the waste.", "That is not what we found. Meals above 60 degrees: 13.10 percent waste. Meals between 48 and 60: 13.41. Almost no difference. But below 48 degrees, waste jumps to 18.76 percent.", "So it is not a slope, it is a threshold. Travel time shows the same shape on the right. Trips up to an hour look alike, but trips over an hour reach 19 percent waste, because those meals arrive at about 40 degrees."], ["If cold food is the trigger, question 7 is: which ways of delivering let food go cold?", "This is where Nimisha's flag pays off. In this query, the average of the cold-arrival flag times 100 gives the percentage of deliveries arriving below 48 degrees, for each transport method.", "The chart is very clear. One in three boat deliveries arrives cold, and almost one in four walking-cart deliveries. Thermal pickups and electric motorbikes rarely do, and closed vans never did.", "For question 6, we used PROC CORR to check distance. The correlation with waste is only 0.22, which is weak. So it is not distance on its own. It is long, exposed routes, like boats and walking carts, where food loses heat."], ["Question 8 asks whether regions differ. We used the same GROUP BY pattern, this time by regional cluster, and added local sourcing to the query.", "In the remote 3T border and interior areas, trips take almost 49 minutes, nearly 30 percent of meals arrive cold, and the cost after waste is the highest, about 17,100 rupiah. In Java's big cities, trips take 15 minutes, no meals arrive cold, and cost is lowest.", "But look at the sourcing column. Remote areas buy over 82 percent of their food locally, against 57 percent in Java's cities. So buying locally is good for farmers but comes with harder deliveries. Both must be planned together. Over to Srishti."], ["Thank you, Rishabh. Delivery is only half the story. Questions 9 and 11 ask who is eating, and why food is left.", "This query groups meals by recipient group. It also averages the high-waste flag, which gives the share of meals with more than a fifth left over.", "Primary-school children waste the most, 16.73 percent, and one in four of their meals has over 20 percent left. Average meal cost is almost the same for every group, so this is not about cheaper food.", "For question 11, we grouped by the listed waste reason. Where big portions were the reason, waste was over 19 percent, even though those meals arrived hot, at almost 65 degrees. So this waste is about portions and menus, not delivery."], ["Questions 10 and 13 look at the food itself.", "CASE WHEN inside PROC SQL lets us create calorie groups on the fly: under 600, 600 to 749, and 750 and above. The chart shows smaller meals are wasted at 16 percent, and the largest at under 11.", "PROC CORR measures how strongly two things move together, on a scale from minus one to one. Calories and waste give minus 0.39, the strongest link with waste in our data. Meal cost and waste give just 0.04, so spending more per meal does not reduce waste.", "For protein, a GROUP BY on protein type showed beef gives protein at about 492 rupiah per gram, the cheapest, and milk at about 805.", "One caution: smaller meals may go to younger children."], ["Question 14 asks whether a few extreme deliveries are driving our results.", "PROC CORR gave us a clue. Pearson uses the actual values and gives 0.25 for travel time and waste. Spearman ranks the values first, so extreme cases count less, and gives only 0.12. When Pearson is about double Spearman, a few extreme cases are usually pushing the number up.", "So we looked at them. PROC SORT with DESCENDING put the worst deliveries at the top, and PROC PRINT with OBS=25 showed the top 25. A WHERE statement printed every meal with more than 30 percent waste.", "There were only five, all by boat, all arriving at 30 degrees. And boats dominate the top 25 lists. Vishal will now test what this means."], ["Thank you, Srishti. Question 15 asks whether our findings hold. We ran two tests.", "Test one. PROC MEANS showed that 95 percent of trips take 70 minutes or less. A subsetting IF, the line \"if transit time is at most 70\", keeps only those trips in a new dataset. That removes 77 deliveries. We ran PROC CORR again, and the link between travel time and waste fell from 0.25 to 0.09. So the travel-time link comes mostly from the slowest trips.", "Test two. Is the temperature jump just remote areas being different? We grouped by geography and temperature band together. Inside rural areas alone, cold meals still waste 18.78 percent, against about 13 for warm ones.", "So our main finding, the 48-degree threshold, survives both tests."], ["So what should the programme do? Each recommendation is tied to its questions, shown in the tags.", "One: watch the temperature. Questions 4, 12 and 15 all point to the 48-degree line. Record temperature on arrival and flag meals below it. That is about 8 percent of deliveries, and they carry the most waste.", "Two: plan hard routes separately. Questions 7, 8 and 14 show boats and walking carts, mostly in remote areas, are where food goes cold.", "Three: right-size portions. Questions 9, 11 and 13 show young children and big portions drive waste even when food is hot.", "Four: check the reasons on the ground, because the listed reasons came with the data and need confirming.", "Each should be tested on a small scale before rolling out."], ["To close, here is what we can say and what we cannot.", "Our data clearly shows three things. Waste jumps sharply once food drops below 48 degrees, and that survives both our tests. Boats and walking carts are where food goes cold. And young children and big portions drive waste even when food is hot.", "But we must be honest about the limits. There are no dates, so we cannot talk about trends. Our results are links between measures, not proof of cause. And we could not confirm the original source of the data.", "Generative AI tools, including Claude, supported our code review and drafting, but we ran the code ourselves and verified every number in SAS.", "Thank you for listening. We are happy to take your questions."]];
+const QMAP = {Q1:9,Q2:2,Q3:2,Q4:10,Q5:10,Q6:11,Q7:11,Q8:12,Q9:13,Q10:14,Q11:13,Q12:9,Q13:14,Q14:15,Q15:16};
+const KW = /^(proc|sql|select|from|group|by|order|having|calculated|as|quit|run|data|set|if|then|else|case|when|end|means|import|sort|print|where|corr|drop|count|avg|distinct|IFN|IFC|descending|desc|out|dbms|replace|sheet|getnames|datafile|pearson|spearman|nosimple|var|n|nmiss|p1|p99|p90|p95|max|format)$/i;
+const esc = t => t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const hl = lines => lines.map(l => l.split(/("[^"]*"|\b\w+\b)/).map(p => /^"/.test(p) ? `<span class="s">${esc(p)}</span>` : KW.test(p) ? `<span class="k">${p}</span>` : /^\d+(\.\d+)?$/.test(p) ? `<span class="n">${p}</span>` : esc(p)).join("")).join("\n");
+const m = (id, cls="mas") => `<svg class="${cls}" viewBox="0 0 600 600" aria-hidden="true"><use href="#m-${id}"/></svg>`;
+const num = (v, dec=2, suf="", pre="") => `<span class="cnt" data-to="${v}" data-dec="${dec}" data-suf="${suf}" data-pre="${pre}">${pre}${Number(v).toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec})}${suf}</span>`;
+const bars = (rows, max, suf="%") => `<div class="bars">${rows.map(([l,v,h]) => `<div class="br"><span>${l}</span><i><b class="${h?"hi":""}" style="--w:${(v/max*100).toFixed(1)}%"></b></i><em>${num(v,2,suf)}</em></div>`).join("")}</div>`;
+
+const S = [
+ {t:"title"},
+ {t:"Waste is one-seventh of every meal", sub:"Before asking why, we measured how big the problem is.", chips:["Q2","Q3","Output 22"], mas:"lunchbox",
+  lab:"SAS | LINES 268-274", code:["proc sql;","  select avg(total_meal_cost_idr)","           as Avg_Meal_Cost,","         avg(waste_adj_effective_cost_idr)","           as Avg_Effective_Cost,","         avg(waste_adj_effective_cost_idr)","         - avg(total_meal_cost_idr)","           as Avg_Extra_Cost","  from work.mbg_clean;"],
+  ex:"This asks SAS for three averages across all 1,549 meals: what a meal costs to cook, what it costs once the wasted food is counted, and the gap between the two.",
+  quiz:["On average, how much of each meal is left on the plate?",["About 5%","About 14%","About 30%"],1],
+  res:`<p class="lab">What one meal really costs (IDR)</p><div class="row"><div><div class="big">${num(13.61,2,"%")}</div><p class="note">of each meal is left uneaten</p></div><div><div class="big b">${num(2204,0,"","+")}</div><p class="note">rupiah lost per meal (16.28%)</p></div></div>
+   <div class="cost"><div><b>Cooking cost</b><div class="seg" style="--w:86%"><span style="background:var(--sky);flex:1">13,514</span></div></div>
+   <div><b>Real cost of the food eaten</b><div class="seg" style="--w:100%"><span style="background:var(--sky);flex:13514">13,514</span><span style="background:var(--red);flex:2204">+2,204</span></div></div></div>`,
+  ans:["ANSWER","On average 13.61% of each meal is left uneaten. That adds about IDR 2,204 (16.28%) to the cost of every meal that is actually eaten."]},
+ {t:"q3"},
+ {t:"p4"},
+ {t:"Importing the workbook and fixing long names", sub:"SAS cuts column names at 32 characters, so three names arrived broken.", chips:["Outputs 1-2"], mas:"bot",
+  lab:"SAS | LINES 3-23 (SHORTENED)", code:['proc import datafile="/home/u64621191/','    MBG_Group9_Final_Analytical_Dataset.xlsx"',"    out=work.mbg_import dbms=xlsx replace;",'    sheet="Cleaned_Data"; getnames=yes;',"run;","data work.mbg_raw;","  set work.mbg_import(drop=arrival_temperature_band","      transit_time_band waste_band","      effective_cost_uplift_pct);","  waste_adj_effective_cost_idr =","      waste_adjusted_effective_cost_id;","run;"],
+  ex:"PROC IMPORT copies the Excel sheet into SAS. The DATA step then leaves out four groups we had made by hand in Excel, and copies each name SAS cut short into a short, clear new name.",
+  quiz:["Why did SAS cut off three column names?",["They had spaces in them","SAS names stop at 32 characters","They were duplicates"],1],
+  res:`<p class="lab">What SAS saw</p><p class="mono">waste_adjusted_effective_cost_id<s style="color:#B9B4D0">r</s></p><p class="note">The last "r" is cut off. We copy each of the 3 broken names into a short, clear name.</p>
+   <div class="row" style="margin-top:12px"><div><div class="big o">${num(30,0)}</div><p class="note">columns imported</p></div><div><div class="big b">${num(26,0)}</div><p class="note">kept after dropping 4 groups made in Excel</p></div></div>`,
+  ans:["WHY IT MATTERS","Every later step reads readable names, and no group depends on hand-made Excel work. All groups are rebuilt in code."]},
+ {t:"Can we trust the data?", sub:"Before any analysis, we checked for duplicates, blanks and strange limits.", chips:["Outputs 3-6"], mas:"bot",
+  lab:"SAS | LINES 30-41 AND 53", code:["proc sql;","  select count(*) as Total_Records,","         count(distinct distribution_id)","           as Unique_Distribution_IDs","  from work.mbg_raw;","  select distribution_id,","         count(*) as ID_Frequency","  from work.mbg_raw","  group by distribution_id","  having calculated ID_Frequency > 1;","quit;","proc means data=work.mbg_raw n nmiss p1 p99 ...;"],
+  ex:"count(*) counts every row; count(distinct ...) counts each ID once. If both match, nobody appears twice. The second query lists any ID that shows up more than once. PROC MEANS then counts blanks in every number column.",
+  quiz:["How many duplicate delivery IDs did SAS find?",["0","12","124"],0],
+  res:`<p class="lab">What SAS returned</p><ul class="checks"><li><i>✓</i>1,549 rows and 1,549 unique IDs</li><li><i>✓</i>The duplicate query returned no rows</li><li><i>✓</i>0 missing values in 17 numeric columns</li><li class="w"><i>!</i>Hard limits: temperature never below 30°C, travel capped at 120 min, risk capped at 10</li></ul>`,
+  ans:["ANSWER","Yes for completeness: no duplicates and no blanks. But the hard limits and unknown source mean we treat it as a realistic case study."]},
+ {t:"Turning numbers into groups we can compare", sub:"One DATA step builds 8 new columns: 3 bands, 2 flags, 2 groupings and 1 cost measure.", chips:["Outputs 7-8"], mas:"bot",
+  lab:"SAS | LINES 73-75 AND 91-93", code:["if food_arrival_temperature_celsius < 48",'   then arrival_temperature_band = "Below 48C";',"else if food_arrival_temperature_celsius <= 60",'   then arrival_temperature_band = "48-60C";','else arrival_temperature_band = "Above 60C";',"","cold_arrival_flag =","   IFN(food_arrival_temperature_celsius < 48, 1, 0);","high_waste_flag =","   IFN(plate_waste_percentage > 20, 1, 0);","sourcing_level = IFC(local_farmer_sourcing_pct",'   >= 70, "High local", "Low local");'],
+  ex:"IF / ELSE IF sorts each meal into a temperature band, like sorting laundry into piles. IFN writes 1 for yes and 0 for no, and IFC writes one of two labels.",
+  quiz:["Ten boat meals, three flagged 1 for arriving cold. What is the average of the flag?",["0.03","0.3","3"],1],
+  res:`<p class="lab">The 1-or-0 trick</p><p class="note">Ten boat deliveries, flagged 1 if they arrived cold:</p><div class="dots">${[1,0,0,1,0,0,0,1,0,0].map((f,i)=>`<span class="${f?"y":""}" style="--d:${i}">${f}</span>`).join("")}</div>
+   <p style="font-weight:800;font-size:18px;margin:8px 0 4px">Average = 3 ÷ 10 = 0.3, so <span style="color:var(--red)">30% arrived cold</span></p><p class="mono">In SQL: avg(cold_arrival_flag) * 100</p>`,
+  ans:["WHY IT MATTERS","Every question that compares groups (Q4 to Q9) runs on these columns, and averaging a flag turns it into a percentage."]},
+ {t:"Do the supplied measures add up?", sub:"The data came with ready-made measures but no formulas. We rebuilt three and compared.", chips:["Q3","Output 9"], mas:"coin",
+  lab:"SAS | LINES 118-123", code:["effective_cost_check = total_meal_cost_idr","    / (1 - plate_waste_percentage / 100);","effective_cost_difference =","    waste_adj_effective_cost_idr","    - effective_cost_check;","","ratio_check = total_meal_cost_idr","    / estimated_protein_grams;","","cooling_check = (75 - food_arrival_temperature_celsius)","    / transit_time_minutes;"],
+  ex:"We rebuild three supplied columns with our own formula and subtract ours from theirs. If the difference is about zero, we have found exactly how they were made.",
+  quiz:["If our formula matches theirs, what is the 16.28% cost uplift really?",["A new discovery","Waste written in rupiah","A data error"],1],
+  res:`<p class="lab">Difference: supplied minus ours</p><table><thead><tr><th>Measure</th><th>Smallest to largest</th></tr></thead><tbody><tr><td>Effective cost</td><td>-0.50 to 0.50 (rounding)</td></tr><tr><td>Cost per g protein</td><td>-0.05 to 0.05 (rounding)</td></tr><tr><td>Cooling rate</td><td>-0.68 to 0.00 (6 capped at 1.8)</td></tr></tbody></table>`,
+  ans:["ANSWER","They are simple formulas. So the 16.28% cost uplift is waste written in rupiah, and some strong links in the data are built in."]},
+ {t:"Is the rating separate from what it measures?", sub:"We cross-tabulated the programme rating against our temperature bands.", chips:["Q1","Q12","Output 13"], mas:"rice",
+  lab:"SAS | LINES 166-172", code:["proc sql;","  select bgn_program_compliance_tier,","         arrival_temperature_band,","         count(*) as Records","  from work.mbg_clean","  group by bgn_program_compliance_tier,","           arrival_temperature_band;","quit;"],
+  ex:"GROUP BY with two columns makes one pile for every rating-and-temperature combination, then counts the meals in each pile.",
+  quiz:["How many Non-Compliant meals arrived warmer than 48°C?",["0","62","124"],0],
+  res:`<p class="lab">Number of deliveries</p><div class="scroll"><table><thead><tr><th>Rating</th><th>Below 48°C</th><th>48-60°C</th><th>Above 60°C</th></tr></thead><tbody>
+   <tr><td>Non-Compliant</td><td class="hot">124</td><td class="z">0</td><td class="z">0</td></tr><tr><td>Marginal</td><td class="z">0</td><td>140</td><td>171</td></tr><tr><td>Standard</td><td class="z">0</td><td>138</td><td>843</td></tr><tr><td>Exemplary</td><td class="z">0</td><td class="z">0</td><td>133</td></tr></tbody></table></div>
+   <p class="note">Exemplary never exceeds 9.9% waste; Standard never exceeds 19.9%.</p>`,
+  ans:["ANSWER","No. The rating is built from temperature and waste, so we use it to describe the programme, never as proof of what causes waste."]},
+ {t:"Does waste rise steadily as food cools?", sub:"We averaged waste in each temperature band and each travel-time band.", chips:["Q4","Q5","Outputs 14-15"], mas:"thermo_hot", swap:"thermo_cold",
+  lab:"SAS | LINES 174-183", code:["proc sql;","  select arrival_temperature_band,","         count(*) as Records,","         avg(plate_waste_percentage)","           as Avg_Waste format=8.2,","         avg(transit_time_minutes)","           as Avg_Transit_Min format=8.2","  from work.mbg_clean","  group by arrival_temperature_band","  order by Avg_Waste desc;"],
+  ex:"Sort the meals into temperature piles, then average the waste and travel time in each pile, with the biggest waste first.",
+  quiz:["As food cools from hot to cold, what happens to waste?",["It rises step by step","It stays flat, then jumps below 48°C","It goes down"],1],
+  res:`<p class="lab">Average plate waste by arrival temperature</p>${bars([["Above 60°C",13.10],["48-60°C",13.41],["Below 48°C",18.76,1]],20)}
+   <p class="lab" style="margin-top:14px">By travel time</p>${bars([["Up to 30 min",13.11],["31-60 min",13.40],["Over 60 min",19.16,1]],20)}`,
+  ans:["ANSWER","Not steadily. Waste stays flat for warm meals, then jumps about 5.7 points below 48°C. Trips over an hour hurt because food arrives at about 40°C."]},
+ {t:"Which ways of delivering lose heat?", sub:"Here the cold-arrival flag becomes a percentage for each transport method.", chips:["Q6","Q7","Output 16"], mas:"boat",
+  lab:"SAS | LINES 196-207 (SHORTENED)", code:["proc sql;","  select delivery_transport_mode,","         avg(delivery_distance_km)","           as Avg_Distance_Km,","         avg(cold_arrival_flag) * 100","           as Pct_Below_48C,","         avg(plate_waste_percentage)","           as Avg_Waste","  from work.mbg_clean","  group by delivery_transport_mode;"],
+  ex:"Same GROUP BY pattern, this time by transport method. The average of the 1-or-0 cold flag, times 100, is the % of meals that arrived cold.",
+  quiz:["Which delivery method has the most cold arrivals?",["Closed van","Electric motorbike","Boat"],2],
+  res:`<p class="lab">Deliveries arriving below 48°C</p>${bars([["Boat",33.64,1],["Walking cart",23.94,1],["Electric motorbike",4.50],["Thermal pickup",1.78],["Closed van",0.00]],36)}<p class="note">Distance alone is only weakly linked to waste (r = 0.22).</p>`,
+  ans:["ANSWER","Boats (33.6% arrive cold) and walking carts (23.9%) lose heat; closed vans never did. It is long, exposed routes, not distance on its own."]},
+ {t:"Do remote regions pay more for the same meal?", sub:"We grouped by region and added local sourcing to the same query.", chips:["Q8","Outputs 17, 21"], mas:"coin", wide:true,
+  lab:"SAS | LINES 209-221 (SHORTENED)", code:["select regional_cluster, avg(transit_time_minutes) as Avg_Transit_Min,","       avg(cold_arrival_flag) * 100 as Pct_Below_48C, avg(plate_waste_percentage) as Avg_Waste,","       avg(local_farmer_sourcing_pct) as Avg_Local_Sourcing, ...","from work.mbg_clean group by regional_cluster order by Avg_Waste desc;"],
+  ex:"Group by region and average travel time, cold share, waste and local buying, all in one query.",
+  quiz:["Which region buys the most food from local farmers?",["Java metropolitan","3T border and interior areas","Urban areas outside Java"],1],
+  res:`<table class="stack"><thead><tr><th>Region</th><th>Travel (min)</th><th>Arrive cold</th><th>Waste</th><th>Bought locally</th><th>Cost after waste (IDR)</th></tr></thead><tbody>
+   <tr class="hot"><td>3T border and interior areas</td><td>48.8</td><td>29.3%</td><td>14.79%</td><td>82.5%</td><td>17,104</td></tr>
+   <tr><td>Rural and island areas</td><td>31.5</td><td>12.2%</td><td>13.88%</td><td>82.2%</td><td>16,257</td></tr>
+   <tr><td>Urban areas outside Java</td><td>16.2</td><td>0.7%</td><td>13.32%</td><td>72.4%</td><td>15,449</td></tr>
+   <tr><td>Java metropolitan</td><td>15.5</td><td>0.0%</td><td>13.08%</td><td>57.5%</td><td>14,861</td></tr></tbody></table>`,
+  ans:["ANSWER","Yes. Remote 3T areas have the longest trips, most cold meals and highest cost, yet buy the most food locally. The two goals must be planned together."]},
+ {t:"Who leaves the most food on the plate?", sub:"Not all waste is a delivery problem. We grouped by recipient and by the listed waste reason.", chips:["Q9","Q11","Outputs 19-20"], mas:"lunchbox",
+  lab:"SAS | LINES 234-245 (SHORTENED)", code:["proc sql;","  select beneficiary_category,","         avg(plate_waste_percentage)","           as Avg_Waste,","         avg(high_waste_flag) * 100","           as Pct_Above_20_Waste,","         avg(total_meal_cost_idr)","           as Avg_Meal_Cost","  from work.mbg_clean","  group by beneficiary_category;"],
+  ex:"Group by recipient group. Averaging the high-waste flag gives the share of meals with more than a fifth left over.",
+  quiz:["Which group leaves the most food on the plate?",["Primary-school children","Senior secondary students","Boarding-school students"],0],
+  res:`<p class="lab">Average plate waste</p>${bars([["Primary school",16.73,1],["Health post",12.29],["Junior secondary",12.21],["Senior secondary",12.07],["Boarding school",7.62]],20)}
+   <div class="row" style="margin-top:12px"><div><div class="big">1 in 4</div><p class="note">primary-school meals have over 20% left</p></div><div><div class="big o">${num(19.35,2,"%")}</div><p class="note">waste where big portions were the reason, even at 64.8°C</p></div></div>`,
+  ans:["ANSWER","Primary-school children waste the most (16.73%). Big portions cause high waste even when food is hot, so better delivery alone will not fix it."]},
+ {t:"Does a bigger or pricier meal get eaten?", sub:"We grouped calories with CASE WHEN, then measured links with PROC CORR.", chips:["Q10","Q13","Outputs 18, 23-24"], mas:"rice",
+  lab:"SAS | LINES 277-287 AND 291", code:["select case","  when estimated_calories_kcal < 600",'    then "1. Under 600 kcal"',"  when estimated_calories_kcal < 750",'    then "2. 600-749 kcal"','  else "3. 750 kcal and above"',"  end as calorie_level,","  avg(plate_waste_percentage) as Avg_Waste","from work.mbg_clean group by calorie_level;","","proc corr data=work.mbg_clean","     pearson spearman nosimple;"],
+  ex:"CASE WHEN makes calorie groups on the fly, like an IF inside SQL. PROC CORR then measures how strongly two numbers move together, from -1 to +1.",
+  quiz:["Does spending more per meal cut waste?",["Yes, strongly","No real link","More cost means more waste"],1],
+  res:`<p class="lab">Average plate waste by calories</p>${bars([["Under 600 kcal",16.02,1],["600-749 kcal",13.96],["750+ kcal",10.79]],20)}
+   <div class="row" style="margin-top:12px"><div><div class="big o">−0.39</div><p class="note">calories vs waste: the strongest link</p></div><div><div class="big b">0.04</div><p class="note">meal cost vs waste: no link</p></div><div><div class="big b">IDR 492</div><p class="note">per g of protein for beef, the cheapest (milk: 805)</p></div></div>`,
+  ans:["ANSWER","Fuller meals are wasted less, but spending more per meal does not reduce waste. Beef gives protein at the lowest cost per gram."]},
+ {t:"Are a few extreme deliveries driving results?", sub:"We sorted the worst cases to the top and compared two kinds of correlation.", chips:["Q14","Outputs 24-27"], mas:"boat",
+  lab:"SAS | LINES 300-327 (SHORTENED)", code:["proc sort data=work.mbg_clean","     out=work.top_waste;","  by descending plate_waste_percentage","     distribution_id;","run;","proc print data=work.top_waste(obs=25);","run;","proc print data=work.mbg_clean;","  where plate_waste_percentage > 30;","run;"],
+  ex:"PROC SORT puts the worst meals first, PROC PRINT shows the top 25, and WHERE prints only the meals with more than 30% waste.",
+  quiz:["Pearson says 0.25, Spearman says 0.12. What does that hint?",["A few extreme trips push the link up","Travel time has no effect at all","The data has errors"],0],
+  res:`<p class="lab">Travel time vs waste</p><div class="row"><div><div class="big">${num(0.25,2)}</div><p class="note"><b>Pearson</b>: uses actual values</p></div><div><div class="big b">${num(0.12,2)}</div><p class="note"><b>Spearman</b>: uses rankings</p></div></div>
+   <ul class="checks" style="margin-top:10px"><li class="w"><i>5</i>deliveries had over 30% waste: all by boat, all at 30°C</li><li class="w"><i>13</i>of the top 25 by waste went by boat</li><li class="w"><i>22</i>of the top 25 by spoilage risk went by boat</li></ul>`,
+  ans:["ANSWER","Partly. The worst cases are long, cold boat trips, and they pull the travel-time link up. That is why we tested it next."]},
+ {t:"Do our findings survive a second look?", sub:"Two tests: remove the slowest trips, then look inside rural areas only.", chips:["Q15","Outputs 28-34"], mas:"bot",
+  lab:"SAS | LINES 330-338 AND 380-387", code:["proc means data=work.mbg_clean","     n p90 p95 p99 max;","  var transit_time_minutes;","run;","data work.mbg_trimmed;","  set work.mbg_clean;","  if transit_time_minutes <= 70;","run;","","  group by geography_group,","           arrival_temperature_band"],
+  ex:"PROC MEANS finds that 95% of trips take 70 minutes or less. The subsetting IF keeps only those trips, and we re-run the correlation and the group comparison.",
+  quiz:["Drop the slowest 5% of trips. What happens to the travel-time link?",["It stays the same","It falls by about two-thirds","It doubles"],1],
+  res:`<p class="lab">Test 1: drop trips over 70 min (77 deliveries)</p><div class="row"><div><div class="big b">0.250 → 0.092</div><p class="note">The travel-time link mostly comes from the slowest, coldest trips.</p></div></div>
+   <p class="lab" style="margin-top:12px">Test 2: rural and remote areas only</p>${bars([["Cold rural meals",18.78,1],["Warm rural meals",13.2]],20)}<p class="note">The 48°C jump is not a city-versus-country effect.</p>`,
+  ans:["ANSWER","The 48°C threshold survives both tests. The travel-time link mostly does not: it is really about the slowest, coldest trips."]},
+ {t:"recs"},
+ {t:"end"}
+];
+S.forEach((s,i)=>{s.i=i;s.notes=NOTES[i]||[];});
+
+const head = s => `<div class="hd"><h2 class="ttl">${s.t}</h2><div class="chips">${(s.chips||[]).map((c,k)=>/^Q\d/.test(c)?`<button class="chip q" style="--d:${k}" data-jump="${QMAP[c]}" aria-label="${c}">${c}</button>`:`<span class="chip" style="--d:${k}">${c}</span>`).join("")}</div></div><p class="sub">${s.sub}</p>`;
+const codeBox = s => `<div class="code" data-s="1"><div class="bar"><p class="lab">${s.lab}</p><button class="xb" data-flip>Explain it simply</button></div><pre>${hl(s.code)}</pre><div class="ex">${s.ex}</div></div>`;
+const bottom = (s, step) => `<div class="bottom">${m(s.mas)}${s.swap?m(s.swap,"mas cold swap"):""}<div class="bub" data-s="${step}"><b>${s.ans[0]}</b>${s.ans[1]}</div></div>`;
+const quizBox = s => `<div class="quiz" data-s="2" data-until="3"><h3>Guess first!</h3><p>${s.quiz[0]}</p>${s.quiz[1].map((o,k)=>`<button class="opt" data-opt="${k}">${o}</button>`).join("")}<div class="verdict" aria-live="polite"></div></div>`;
+const std = s => `<div class="in">${head(s)}${s.wide?`${codeBox(s)}${quizBox(s)}<div class="card" data-s="3">${s.res}</div>`:`<div class="two">${codeBox(s)}<div class="cell">${quizBox(s)}<div class="card" data-s="3">${s.res}</div></div></div>`}${bottom(s,3)}</div>`;
+
+const title = () => `<div class="in"><div class="hero"><div><span class="kick">IMT Ghaziabad | Tech Readiness | Group 9</span><h1 class="logo">Where does<span>the food go?</span></h1>
+ <p class="tag">15 questions, 1 SAS program and 1,549 free-meal deliveries from Indonesia's MBG programme</p>
+ <p class="names">Ayush Sood · Divyanshi Agarwal · Nimisha Suresh Kadam · Rishabh Pandey · Srishti · Vishal Vinayan</p></div>
+ <div class="heroart">${m("rice","r").replace('class="r"','class="r" style="width:78%;height:78%;left:6%;top:0"')}${m("thermo_hot","t").replace('class="t"','class="t" style="width:34%;height:34%;right:0;top:46%"')}${m("boat","bt").replace('class="bt"','class="bt" style="width:42%;height:42%;left:-4%;top:58%"')}</div></div>
+ <div class="two"><div class="code" data-s="1"><div class="bar"><p class="lab">SAS | SIMPLIFIED FROM OUTPUT 14</p><button class="xb" data-flip>Explain it simply</button></div><pre>${hl(["proc sql;","  select arrival_temperature_band,","         avg(plate_waste_percentage)","  from work.mbg_clean","  group by arrival_temperature_band;"])}</pre><div class="ex">Put every meal into a pile by how warm it arrived, then average the waste in each pile.</div></div>
+ <div class="card" data-s="2"><p class="lab">Output</p>${bars([["Below 48°C",18.76,1],["48-60°C",13.41],["Above 60°C",13.10]],20)}</div></div>
+ <p style="margin:0" data-s="0" data-until="1"><span class="hint">Press → or tap Next to reveal</span></p></div>`;
+
+const q3 = s => {
+ const th = [["How big is the problem?","var(--sky)",[["Q1","Rating shares"],["Q2","Plate waste"],["Q3","Cost of waste"]]],["Does delivery matter?","var(--red)",[["Q4","Arrival temperature"],["Q5","Travel time"],["Q6","Distance"],["Q7","Transport method"],["Q8","Region"]]],["Who and what is on the plate?","var(--orange)",[["Q9","Recipient groups"],["Q10","Protein types"],["Q11","Waste reasons"],["Q13","Calories and cost"]]],["Can we trust the labels?","var(--green)",[["Q12","Programme ratings"],["Q14","Unusual records"]]],["Do the findings hold?","var(--navy)",[["Q15","Two robustness tests"]]]];
+ return `<div class="in">${head({t:"Fifteen questions in five themes",sub:"We wrote the questions before writing the code. Tap any question to jump to its answer."})}
+ <div class="themes">${th.map(([h,c,qs],k)=>`<div class="card theme" style="--d:${k};--c:${c}"><h3 style="color:${c==="var(--navy)"?"var(--navy)":c}">${h}</h3>${qs.map(([q,t])=>`<button class="qb" data-jump="${QMAP[q]}"><b>${q}</b><span>${t}</span></button>`).join("")}</div>`).join("")}</div>
+ <div class="bottom">${m("rice")}<div class="bub" data-s="1"><b>TIP</b>Every answer in this talk traces back to one of these questions and one numbered SAS output.</div></div></div>`;
+};
+const p4 = s => {
+ const st = [["Import and rename","1-28","1-2","PROC IMPORT, DATA step","Divyanshi",28,"var(--sky)",5],["Check quality","30-63","3-6","PROC SQL, PROC MEANS","Divyanshi",34,"var(--green)",6],["Prepare and verify","65-129","7-9","DATA step, IFN, IFC","Nimisha",65,"#E0A800",7],["Describe and compare","131-289","10-23","PROC SQL GROUP BY, PROC FREQ","Nimisha, Rishabh, Srishti",159,"var(--orange)",9],["Relate and find outliers","291-328","24-27","PROC CORR, SORT, PRINT","Srishti",38,"#9B5DE5",15],["Test and export","330-403","28-35","Subsetting IF, PROC EXPORT","Vishal",74,"var(--red)",16]];
+ return `<div class="in">${head({t:"One program: 403 lines, 35 outputs",sub:"The program runs top to bottom in six stages. Bar widths show how many lines each stage takes. Tap a stage to jump to it."})}
+ <div class="lines">${st.map((r,k)=>`<span style="flex:${r[5]};background:${r[6]};--d:${k}"></span>`).join("")}</div>
+ <div class="stages">${st.map((r,k)=>`<button class="card stage" style="--d:${k};--c:${r[6]}" data-jump="${r[7]}"><span class="n">${k+1}</span><h3>${r[0]}</h3><small>Lines ${r[1]} · Outputs ${r[2]}</small><span>${r[3]}</span><small style="color:var(--blue)">${r[4]}</small></button>`).join("")}</div>
+ <div class="bottom">${m("bot")}<div class="bub" data-s="1"><b>TIP</b>Each card shows who presents that stage. Divyanshi starts with stages 1 and 2.</div></div></div>`;
+};
+const recs = s => {
+ const r = [["Watch the temperature","Record temperature on arrival and flag meals below 48°C: about 8% of deliveries, with the most waste.",["Q4","Q12","Q15"],"var(--sky)","1"],["Plan hard routes separately","Give boat and walking routes insulated boxes, extra time and serving points closer to schools.",["Q7","Q8","Q14"],"var(--red)","2"],["Right-size portions","Test smaller or adjustable portions and menus with primary-school children, without cutting nutrition.",["Q9","Q11","Q13"],"var(--orange)","3"],["Confirm the reasons","The waste reasons were written into the data. Confirm them with school visits and student feedback.",["Q11","Q12"],"var(--green)","4"]];
+ return `<div class="in">${head({t:"From answers to actions",sub:"Each recommendation traces back to the questions that support it. Tap a tag to see the evidence."})}
+ <div class="recs">${r.map(([h,b,qs,c,n],k)=>`<div class="card rec" style="--d:${k};--c:${c}"><div class="ic">${n}</div><div><h3>${h}</h3><p>${b}</p><div class="ev">${qs.map(q=>`<button data-jump="${QMAP[q]}">${q}</button>`).join("")}</div></div></div>`).join("")}</div>
+ <div class="bottom">${m("rice")}<div class="bub" data-s="1"><b>TIP</b>Start small: pilot each idea in a few kitchens, measure the waste again, then scale up.</div></div></div>`;
+};
+const end = s => `<div class="in"><div class="parade">${["rice","thermo_hot","coin","boat","lunchbox","bot"].map((x,k)=>m(x,"pm").replace('class="pm"',`style="--d:${k}"`)).join("")}</div>
+ <h2 class="ttl" style="justify-self:center;margin:0">Food is lost when it arrives cold or the portion doesn't fit the child</h2>
+ <div class="cols"><div class="card" data-s="1"><h3 style="margin:0;color:var(--green)">The data shows</h3><ul><li>A sharp waste jump below 48°C, robust to both tests</li><li>Boats and walking carts are where food goes cold</li><li>Young children and big portions drive waste, even with hot food</li></ul></div>
+ <div class="card" data-s="2"><h3 style="margin:0;color:var(--red)">The data cannot show</h3><ul><li>Trends over time: there are no dates</li><li>Causes: these are links between measures</li><li>Official status: the original source is unconfirmed</li></ul></div></div>
+ <p class="final" data-s="3" id="finalScore"></p>
+ <p class="thanks" data-s="3">Thank you!</p>
+ <p class="final" data-s="3" style="font-size:15px;font-weight:700">Generative AI tools, including Claude, supported code review and drafting. The group ran the code and verified every result in SAS.</p>
+ <button class="restart" data-s="3" data-jump="1">Start again</button></div>`;
+
+const deck = document.getElementById("deck");
+deck.innerHTML = S.map(s => `<section class="slide" id="sl${s.i+1}" aria-label="Slide ${s.i+1}">${s.t==="title"?title():s.t==="q3"?q3(s):s.t==="p4"?p4(s):s.t==="recs"?recs(s):s.t==="end"?end(s):std(s)}</section>`).join("");
+const slides = [...deck.children];
+const maxStep = slides.map(el => Math.max(0,...[...el.querySelectorAll("[data-s]")].map(e => +e.dataset.s)));
+
+let state = {i:0, st:Array(slides.length).fill(0), ans:{}};
+let cur = -1;
+
+const countUp = el => {
+  const to = +el.dataset.to, dec = +el.dataset.dec, t0 = performance.now(), d = 900;
+  const f = t => { const p = Math.min(1,(t-t0)/d), v = to*(1-(1-p)**3); el.textContent = el.dataset.pre + v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec}) + el.dataset.suf; if (p<1) requestAnimationFrame(f); };
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  requestAnimationFrame(f);
+};
+const paint = (k, animate) => {
+  const el = slides[k], st = state.st[k];
+  el.querySelectorAll("[data-s]").forEach(e => {
+    const s = +e.dataset.s, u = e.dataset.until ? +e.dataset.until : 99;
+    const was = e.classList.contains("show");
+    e.classList.toggle("show", s <= st && st < u);
+    e.classList.toggle("gone", st >= u);
+    if (animate && !was && e.classList.contains("show")) { e.querySelectorAll(".cnt").forEach(countUp); setTimeout(() => e.scrollIntoView({block:"nearest", inline:"nearest", behavior:"smooth"}), 350); }
+  });
+  const sw = el.querySelector(".swap");
+  if (sw) { const cold = st >= 3; sw.style.display = cold ? "" : "none"; el.querySelector(".mas:not(.swap)").style.display = cold ? "none" : ""; }
+  const q = S[k].quiz, a = state.ans[k];
+  if (q && a !== undefined) el.querySelectorAll(".opt").forEach((b,j) => { b.classList.toggle("ok", j === q[2]); b.classList.toggle("no", j === a && a !== q[2]); });
+};
+const score = () => {
+  const keys = Object.keys(state.ans), right = keys.filter(k => state.ans[k] === S[k].quiz[2]).length;
+  document.getElementById("score").textContent = `Guesses ${right} / ${keys.length}`;
+  const total = S.filter(s => s.quiz).length;
+  document.getElementById("finalScore").textContent = keys.length ? `You guessed ${right} of ${keys.length} right (out of ${total} quizzes). The mascots are impressed!` : `There were ${total} guess-first quizzes along the way. Try them on your next run!`;
+  return right;
+};
+const notes = k => {
+  document.getElementById("nWho").textContent = `Slide ${k+1}: ${SP[Math.floor(k/3)]}`;
+  const b = document.getElementById("nBody"); b.textContent = "";
+  S[k].notes.forEach(p => { const e = document.createElement("p"); e.textContent = p; b.appendChild(e); });
+};
+const hud = () => {
+  const k = state.i, st = state.st[k], mx = maxStep[k];
+  document.getElementById("count").textContent = `${k+1} / ${slides.length}`;
+  document.getElementById("who").textContent = SP[Math.floor(k/3)];
+  document.getElementById("prog").style.width = `${((k + (mx ? st/mx : 1)) / slides.length) * 100}%`;
+  const names = S[k].quiz ? ["Code","Guess","Result and answer"] : null;
+  document.getElementById("stepTxt").textContent = st < mx ? `Next: ${names ? names[st] : "reveal"}` : (k < slides.length-1 ? "Next: new slide" : "The end");
+  notes(k);
+  document.querySelectorAll(".mgrid button").forEach((b,j) => b.classList.toggle("cur", j === k));
+};
+const activate = k => {
+  if (k === cur) return;
+  if (cur >= 0) slides[cur].classList.remove("on");
+  cur = k; state.i = k;
+  void slides[k].offsetWidth;
+  slides[k].classList.add("on");
+  paint(k, true); hud();
+};
+const go = (k, smooth=true) => {
+  k = Math.max(0, Math.min(slides.length-1, k));
+  deck.scrollTo({left: k * deck.clientWidth, behavior: smooth && !matchMedia("(prefers-reduced-motion:reduce)").matches ? "smooth" : "auto"});
+  activate(k);
+};
+const next = () => { const k = state.i; if (state.st[k] < maxStep[k]) { state.st[k]++; paint(k, true); hud(); } else go(k+1); };
+const prev = () => { const k = state.i; if (state.st[k] > 0 && state.st[k] < maxStep[k]) { state.st[k]--; paint(k, false); hud(); } else go(k-1); };
+
+const boom = (x, y) => {
+  const cols = ["#FFD23F","#F2542D","#4FB3FF","#2BB673","#FF9A1F","#fff"];
+  for (let j=0;j<26;j++) { const d = document.createElement("i"); d.className = "boom"; const a = Math.random()*Math.PI*2, r = 80 + Math.random()*140;
+    d.style.cssText = `left:${x}px;top:${y}px;background:${cols[j%6]};--x:${Math.cos(a)*r}px;--y:${Math.sin(a)*r - 60}px`; document.body.appendChild(d); setTimeout(() => d.remove(), 1200); }
+};
+
+deck.addEventListener("click", e => {
+  const j = e.target.closest("[data-jump]"); if (j) { const k = +j.dataset.jump - 1; go(k); return; }
+  const f = e.target.closest("[data-flip]"); if (f) { const c = f.closest(".code"); c.classList.toggle("flip"); f.textContent = c.classList.contains("flip") ? "Show the code" : "Explain it simply"; return; }
+  const o = e.target.closest(".opt");
+  if (o) {
+    const k = state.i, q = S[k].quiz; if (!q || state.ans[k] !== undefined) return;
+    const pick = +o.dataset.opt; state.ans[k] = pick;
+    const ok = pick === q[2];
+    o.closest(".quiz").querySelector(".verdict").textContent = ok ? "Nailed it!" : `Not quite! It's "${q[1][q[2]]}".`;
+    paint(k, false); score();
+    if (ok) { const r = o.getBoundingClientRect(); boom(r.left + r.width/2, r.top + r.height/2); }
+    setTimeout(() => { if (state.i === k && state.st[k] < 3) { state.st[k] = 3; paint(k, true); hud(); } }, ok ? 1100 : 1700);
+  }
+});
+let tmr;
+deck.addEventListener("scroll", () => { clearTimeout(tmr); tmr = setTimeout(() => activate(Math.round(deck.scrollLeft / deck.clientWidth)), 120); });
+window.addEventListener("resize", () => deck.scrollTo({left: state.i * deck.clientWidth}));
+
+const drawer = document.getElementById("drawer"), menu = document.getElementById("menu");
+const toggleNotes = () => drawer.classList.toggle("open");
+const toggleMenu = () => menu.classList.toggle("open");
+document.getElementById("mgrid").innerHTML = S.map((s,k) => `<button data-go="${k}"><small>${k+1} · ${SP[Math.floor(k/3)]}</small><b>${({title:"Where does the food go?",q3:"Fifteen questions in five themes",p4:"One program: 403 lines, 35 outputs",recs:"From answers to actions",end:"What we can say, and what we can't"})[s.t] || s.t}</b></button>`).join("");
+document.getElementById("mgrid").addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) { menu.classList.remove("open"); go(+b.dataset.go); } });
+document.getElementById("bNext").onclick = next;
+document.getElementById("bPrev").onclick = prev;
+document.getElementById("bNotes").onclick = toggleNotes;
+document.getElementById("bNotesX").onclick = toggleNotes;
+document.getElementById("bMenu").onclick = toggleMenu;
+document.getElementById("bMenuX").onclick = toggleMenu;
+document.getElementById("bFull").onclick = () => { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(()=>{}); } catch(e){} };
+window.addEventListener("keydown", e => {
+  const tg = e.target instanceof Element ? e.target : document.body;
+  if (tg.closest("input,textarea")) return;
+  const k = e.key;
+  if (["ArrowRight","PageDown"," ","Enter"].includes(k) && !(k==="Enter" && tg.closest("button"))) { if (k===" " && tg.closest("button")) return; e.preventDefault(); next(); }
+  else if (["ArrowLeft","PageUp"].includes(k)) { e.preventDefault(); prev(); }
+  else if (k==="n"||k==="N") toggleNotes();
+  else if (k==="m"||k==="M") toggleMenu();
+  else if (k==="f"||k==="F") document.getElementById("bFull").click();
+  else if (k==="Escape") { drawer.classList.remove("open"); menu.classList.remove("open"); }
+  else if (k==="Home") go(0); else if (k==="End") go(slides.length-1);
+});
+
+const start = d => {
+  if (d && Array.isArray(d.st) && d.st.length === slides.length) state = {i:d.i|0, st:d.st, ans:d.ans||{}};
+  slides.forEach((_,k) => paint(k, false));
+  score();
+  requestAnimationFrame(() => go(state.i, false));
+};
+window.claude?.hot?.snapshot?.(() => state);
+window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>
